@@ -9,7 +9,9 @@ When you recieve **fatal damage**, Endurance will **prevent you from dying** and
 
 ## Deep Wound
 **All other status effects** will be **removed** and you will **gain 20 bleed point**. You will **lose 1 bleep point every second**. When all **bleed point is lost**, **you die**. 
-- After taking damage, **bleed point loss speed** will be **increased by 50%**. 
+
+Taking damage will cause these to happen:
+- Taking damage for the 1st time causes **bleed point loss speed** to increase by **50%**. 
 - Taking damage again will instantly **lose 50% current bleed point**. 
 - Taking damage the 3rd time will **immediately kill you**.
 
