@@ -10,10 +10,10 @@ When you recieve **fatal damage**, Endurance will **prevent you from dying** and
 ## Deep Wound
 **All other status effects** will be **removed** and you will **gain 20 bleed point**. You will **lose 1 bleep point every second**. When all **bleed point is lost**, **you die**. 
 
-Taking damage causes these to happen:
-- Taking damage for the 1st time increases **bleed point loss speed** by **50%**. 
-- Taking damage again will instantly **lose 50% current bleed point**. 
-- Taking damage the 3rd time will **immediately kill you**.
+Taking damage multiple times causes these to happen:
+- **1st time:** Increases **bleed point loss speed** by **50%**. 
+- **2nd time:** Instantly **lose 50% current bleed point**. 
+- **3rd time:** Immediately **kills you**.
 
 While **sprinting**, **eating** or **drinking**, the **time required to lose 1 bleed point** is increased to **2.5 seconds**. After **increasing mending progress**, **taking damage from mobs**, or **damaging any non-passive mobs**, bleed point loss will be **paused for 2 seconds**.
 
