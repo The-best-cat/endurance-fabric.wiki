@@ -19,4 +19,4 @@ While under the **Deep Wound** effect, any **health restoration** is converted t
 
 If mending progress is **not increased for 5 seconds**, you will start to lose all mending progress within 10 seconds at most. 
 
-Once mending progress **reaches 20**, **Deep Wound** is **removed**. **50% of your remaining bleed point** is converted to **permanent absorption (at least 4 given)**, and you gain **Regeneration IV** and **Speed I** for **3 seconds**.
+Once mending progress **reaches 20**, **Deep Wound** is **removed**. **40% of your remaining bleed point** is converted to **permanent absorption (at least 3 given)**, and you gain **Regeneration IV** and **Speed I** for **3 seconds**.
