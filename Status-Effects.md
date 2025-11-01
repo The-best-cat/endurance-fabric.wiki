@@ -2,7 +2,7 @@ This mod adds 2 new status effects that are inspired by Dead by Daylight. These 
 - <img width="19" height="19" alt="image" src="https://github.com/user-attachments/assets/6f26dde8-3b9c-4740-a5c6-4d41fff49028" /> **Endurance**
 - <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/bf7ad2e1-0fe1-4cb4-b488-a1ad23238f5c" /> **Deep Wound**
 
-## Endurance 
+## <img width="19" height="19" alt="image" src="https://github.com/user-attachments/assets/6f26dde8-3b9c-4740-a5c6-4d41fff49028" /> Endurance 
 When you recieve **fatal damage**, Endurance will **prevent you from dying** and **set your health to 1**. After that, **Deep Wound** will be applied to you, and **all Endurance effects** will be **removed**.
 
 **If you already have Deep Wound, Endurance will no longer prevent death.**
@@ -13,7 +13,7 @@ When you recieve **fatal damage**, Endurance will **prevent you from dying** and
 - Potion of Endurance
 - Killing mobs
 
-## Deep Wound
+## <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/bf7ad2e1-0fe1-4cb4-b488-a1ad23238f5c" /> Deep Wound
 **All other status effects** will be **removed** and you will **gain 20 bleed point**. You will **lose 1 bleep point every second**. When all **bleed point is lost**, **you die**. 
 
 Taking damage multiple times causes these to happen:
