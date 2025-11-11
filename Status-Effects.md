@@ -13,6 +13,9 @@ When you recieve **fatal damage**, Endurance will **prevent you from dying** and
 - Potion of Endurance
 - Killing mobs
 
+### For each amplifier
+- You will gain Deep Wound with the same amplifier of this status effect.
+
 ## <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/bf7ad2e1-0fe1-4cb4-b488-a1ad23238f5c" /> Deep Wound
 **All other status effects** will be **removed** and you will **gain 20 bleed point**. You will **lose 1 bleep point every second**. When all **bleed point is lost**, **you die**. 
 
@@ -37,3 +40,7 @@ Once mending progress **reaches 20**, **Deep Wound** is **removed**. **40% of yo
 ### Obtainable from
 - Triggering Endurance effect
 - Potion of bleeding
+
+### For each amplifier
+- Bleeding speed +10%
+- Mending speed + 15%
