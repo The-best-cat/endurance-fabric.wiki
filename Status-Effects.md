@@ -43,4 +43,4 @@ Once mending progress **reaches 20**, **Deep Wound** is **removed**. **40% of yo
 
 ### For each amplifier
 - Bleeding speed +10%
-- Mending speed + 15%
+- Mending speed +15%
