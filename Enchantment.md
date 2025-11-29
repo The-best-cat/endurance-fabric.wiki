@@ -18,4 +18,5 @@ When your weapon reaches 20/18/16 tokens, you gain **Endurance I/II/III** for 6 
 
 If **Endurance** applied by this enchantment is not triggered before it expires, the weapon gets 4 tokens back.  
   
-### This enchantment is not obtainable from enchantment tables.
+- This enchantment is not obtainable from enchantment tables.
+- This enchantment costs twice as much in villager trades.
