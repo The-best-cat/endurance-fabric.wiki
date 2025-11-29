@@ -7,7 +7,7 @@ If you wear a chestplate with **Undying** enchantment, you will gain **Endurance
 
 ***
 
-## Borrowed Life I/II/III
+## Borrowed Life I/II/III (Beta)
 ### Applies to:
 Weapon  
 
