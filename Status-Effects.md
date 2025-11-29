@@ -42,5 +42,5 @@ Once mending progress **reaches 20**, **Deep Wound** is **removed**. **40% of yo
 - Potion of bleeding
 
 ### For each amplifier
-- Bleeding speed +8%
-- Mending speed +12%
+- Time it takes to lose 1 bleed point -0.1s
+- Time it takes to gain 1 mending point -0.05s
