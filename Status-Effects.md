@@ -10,8 +10,8 @@ When you recieve **fatal damage**, Endurance will **prevent you from dying** and
 ### Obtainable from
 - Eating food
 - Undying enchantment
+- Borrowed Life enchantment
 - Potion of Endurance
-- Killing mobs
 
 ### For each amplifier
 - You will gain Deep Wound with the same amplifier of this status effect.
