@@ -4,3 +4,16 @@ Chestplate
   
 ### Description:
 If you wear a chestplate with **Undying** enchantment, you will gain **Endurance I/II/III** that **lasts indefinitely**. After **Endurance** is triggered, the chestplate immediately loses 10% max durability, and this enchantment is **deactivated for 2.5/2/1.5 minutes**.
+
+***
+
+## Borrowed Life I/II/III
+### Applies to:
+Weapon  
+
+### Description:
+Every time you kills a passive/non-passive mob, your weapon gains 1/2 tokens. If you already have **Endurance** or **Deep Wound**, you gain 1 less token for each kill.  
+  
+When your weapon reaches 20/18/16 tokens, you gain **Endurance I/II/III** for 6 seconds after your health is reduced to less than or equal to 5, this includes dying. After that, all tokens are consumed.  
+  
+### This enchantment is not obtainable from enchantment tables.
