@@ -12,7 +12,7 @@ If you wear a chestplate with **Undying** enchantment, you will gain **Endurance
 Weapon  
 
 ### Description:
-Every time you directly kill a passive/non-passive mob via melee attack, your weapon gains 1/2 tokens. If you already have **Endurance** or **Deep Wound**, you gain 1 less token for each kill.  
+Every time you directly kill a passive/non-passive mob, your weapon gains 1/2 tokens. If you already have **Endurance** or **Deep Wound**, you gain 1 less token for each kill.  
   
 If your weapon reaches 20/18/16 tokens and you are holding the weapon, you gain **Endurance I/II/III** for 6 seconds after your health is reduced to less than or equal to 5, this includes dying. After that, all tokens are consumed.  
 
