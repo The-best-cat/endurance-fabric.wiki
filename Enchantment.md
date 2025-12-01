@@ -16,7 +16,7 @@ Every time you directly kill a passive/non-passive mob, your weapon gains 1/2 to
   
 If your weapon reaches 20/18/16 tokens, you are holding the weapon, and are not suffering from **Deep Wound**, you gain **Endurance I/II/III** for 6 seconds after your health is reduced to less than or equal to 5, this includes dying. After that, all tokens are consumed.  
 
-If **Endurance** applied by this enchantment is not triggered before it expires, the weapon gets 4 tokens back.  
+If **Endurance** applied by this enchantment are not triggered before it expires, the weapon gets 4 tokens back.  
   
 - This enchantment is not obtainable from enchantment tables.
 - This enchantment costs twice as much in villager trades.
