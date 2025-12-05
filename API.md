@@ -17,6 +17,7 @@ dependencies {
 The 2 status effects are in **EnduranceStatusEffects**. To access them, call:
 ```
 you.addStatusEffect(new StatusEffectInstance(EnduranceStatusEffects.ENDURANCE, 200); 
+
 me.addStatusEffect(new StatusEffectInstance(EnduranceStatusEffects.DEEP_WOUND, -1, 3);
 ```
 
