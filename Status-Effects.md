@@ -16,6 +16,8 @@ When you recieve **fatal damage**, Endurance will **prevent you from dying** and
 ### For each amplifier
 - You will gain Deep Wound with the same amplifier of this status effect.
 
+***
+
 # <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/bf7ad2e1-0fe1-4cb4-b488-a1ad23238f5c" /> Deep Wound
 ## For Players:
 ### <ins>Bleed Point (BP): </ins>
