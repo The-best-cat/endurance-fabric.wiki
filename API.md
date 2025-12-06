@@ -13,7 +13,9 @@ dependencies {
 }
 ```
 
-You also need to add a library mod I wrote for myself in your mods folder for your dev client to run. Click [here](https://github.com/The-best-cat/endurance-fabric/releases/download/duskywisp_library-v1.3.5%2B1.21.10/duskywisp_library-1.3.5+1.21.10.jar) to download the library mod .
+You also need to add a library mod I wrote for myself in your mods folder for your dev client to run. Download the library mod in [Release](https://github.com/The-best-cat/endurance-fabric/releases) and put in into your mods folder.
+
+*Players do not need to download this as this is automatically included.
 
 # Status Effects
 The 2 status effects are in **EnduranceStatusEffects**. To access them, call:
