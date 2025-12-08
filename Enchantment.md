@@ -3,7 +3,9 @@
 Chestplate  
   
 ### Description:
-If you wear a chestplate with this enchantment, you will gain **Endurance I/II/III** that **lasts indefinitely**. After **Endurance** is triggered, the chestplate immediately loses 10/9/8% max durability, and this enchantment is **deactivated** for **2.5/2/1.5 minutes**.
+If you wear a chestplate with this enchantment, you will gain **Endurance I/II/III** that **lasts indefinitely**.  
+
+After **Endurance** applied by this enchantment is triggered, the chestplate immediately loses 10/9/8% of max durability, and this enchantment is **deactivated** for **2.5/2/1.5 minutes**.
 
 ***
 
@@ -19,4 +21,3 @@ Then, consume all tokens and apply the **Deep Wound** effect, the level of which
 After this enchantment is triggered, all enchantments of this type that are not on cooldown go to a **5/4/3** minute cooldown.
   
 - This enchantment is not obtainable from enchantment tables.
-- This enchantment costs twice as much in villager trades.
