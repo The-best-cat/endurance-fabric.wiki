@@ -13,7 +13,7 @@ dependencies {
 }
 ```
 
-You also need to add a library mod I wrote for myself in your mods folder for your dev client to run. Download the library mod in [Release](https://github.com/The-best-cat/endurance-fabric/releases) and put in into your mods folder.
+You also need to add a library mod I wrote for myself in your mods folder for your dev client to run. Download the library mod in [Release](https://github.com/The-best-cat/endurance-fabric/releases) and put in into your run/mods folder.
 
 *Players do not need to download this as this is automatically included.
 
