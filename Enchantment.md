@@ -14,7 +14,7 @@ After **Endurance** applied by this enchantment is triggered, the chestplate imm
 All enchantable items with durability
 
 ### Description:
-When you take fatal damage, for each item you are carrying with this enchantment that is **not** on cooldown, deal **4/5/6** damage to mobs that are hostile towards you within **12 blocks**, and gain **3/4/5** tokens.
+When you take fatal damage, every item in your inventory with this enchantment that is **not** on cooldown deals **4/5/6** damage to mobs that are hostile towards you within **12 blocks** and gain **3/4/5** tokens.
 
 Then, consume all tokens and apply the **Deep Wound** effect, the level of which is the highest level of this enchantment you have, and gain 1 **MP** for each token consumed (15 maximum).
 
