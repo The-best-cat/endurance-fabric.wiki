@@ -27,7 +27,7 @@ During **Deep Wound**, you will not die. Instead, any damage will directly reduc
 
 When all **BP is lost**, **you die**. 
 
-### <ins>Hit Penalty (*Only applies if Deep Wound caused by Endurance): </ins>
+### <ins>Worsening (*Only applies if Deep Wound caused by Endurance): </ins>
 Taking damage multiple times causes these to happen:
 - **1st time:** Increases **BP loss speed** by **50%**. 
 - **2nd time:** Instantly **lose 25% current BP**. 
